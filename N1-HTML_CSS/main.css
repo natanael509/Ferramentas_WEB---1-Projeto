@@ -1,0 +1,114 @@
+body {
+    background-color: #000000;
+    color: white;
+    font-family: Arial, sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 150px;
+}
+.titulo{
+    font-family: Impact, Arial;
+    font-size: 50px;
+    margin: 0 auto;
+    margin-bottom: 0%;
+    justify-content: space-around;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.logoop{
+    height: 250px;
+    vertical-align: middle;
+    margin-top: 0;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+li {
+    display: inline-block;
+    margin: 10px;
+}
+a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+a:hover {
+    color: #facc15;
+}
+.resumos {
+    text-align: center;
+    font-size: 18px;
+}
+.info {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+}
+.sobre, .contato {
+    width: 50%;
+    margin: 100px;
+}
+summary {
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+details {
+    background: #111827;
+    margin: 15px auto;
+    padding: 15px;
+    width: 80%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+details:hover {
+    background: #1f2937;
+    transform: scale(1.02);
+}
+.inscrevase {
+    text-align: center;
+    margin-top: 30px;
+}
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin-right: 10px;
+}
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #facc15;
+    cursor: pointer;
+    font-weight: bold;
+}
+.luffy {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    max-width: 200px;
+}
+.luffy:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+footer, .rodape{
+    text-align: center;
+    margin: 0;
+}
+
